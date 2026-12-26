@@ -6,6 +6,8 @@ A portfolio project built with Power BI.
 
 ![Cover](screenshots/01_Cover.png)
 
+**Demo video and write-up:** [LinkedIn post](https://lnkd.in/p/ejD2wTZu)
+
 ## Business problem
 
 The developer sells units across 8 projects with installment plans (P1-P7), paid in cash or through banks. Management needs one place to see invoiced, collected and outstanding amounts, compare projects, and spot weak installments, banks and periods.
