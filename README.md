@@ -1,6 +1,6 @@
 # Collection & Financial Risk Intelligence Dashboard
 
-An interactive **Power BI** dashboard for a real-estate developer that sells units by installments. It answers one question: **where is the money stuck, and which projects, installments and banks drive the risk?**
+An interactive **Power BI** dashboard built as a case study on Memaar Almorshedy, a real-estate developer that sells units by installments. It answers one question: **where is the money stuck, and which projects, installments and banks drive the risk?**
 
 A portfolio project built with Power BI.
 
