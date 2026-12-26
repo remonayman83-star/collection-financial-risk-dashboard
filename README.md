@@ -2,7 +2,7 @@
 
 An interactive **Power BI** dashboard for a real-estate developer that sells units by installments. It answers one question: **where is the money stuck, and which projects, installments and banks drive the risk?**
 
-Graduation project - Data Analysis Diploma, Route Academy.
+A portfolio project built with Power BI.
 
 ![Cover](screenshots/01_Cover.png)
 
