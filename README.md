@@ -88,6 +88,6 @@ To open the .pbix you need Power BI Desktop and the **HTML Content** custom visu
 
 Power BI - Power Query - DAX - HTML / CSS
 
-## Credits
+## Note
 
-Guided by Eng. Mostafa Kafafy and the Route Academy team. The data comes from a training case study.
+The data comes from a training case study.
